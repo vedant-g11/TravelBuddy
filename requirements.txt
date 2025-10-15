@@ -1,0 +1,28 @@
+# Web Frameworks
+fastapi>=0.104.1
+uvicorn[standard]>=0.24.0
+streamlit>=1.28.0
+
+# Data Models & Validation
+pydantic>=2.5.0
+
+# API & HTTP Requests
+requests>=2.31.0
+
+# AI & LLM
+groq>=0.4.0
+
+# Geolocation & Mapping
+geopy>=2.4.0
+
+# Environment Variables
+python-dotenv>=1.0.0
+
+# Date & Time (built-in, but listed for reference)
+# datetime (standard library)
+
+# JSON Processing (built-in)
+# json (standard library)
+
+# Type Hints (built-in)
+# typing (standard library)

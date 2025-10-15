@@ -1,0 +1,50 @@
+{
+  "chennai": {
+    "entity_id": "MAA",
+    "title": "Chennai (MAA)"
+  },
+  "vadodara": {
+    "entity_id": "BDQ",
+    "title": "Vadodara (BDQ)"
+  },
+  "puri": {
+    "entity_id": "CDG",
+    "title": "Paris Charles de Gaulle (CDG)"
+  },
+  "mumbai": {
+    "entity_id": "BOM",
+    "title": "Mumbai (BOM)"
+  },
+  "surat": {
+    "entity_id": "STV",
+    "title": "Surat (STV)"
+  },
+  "goa": {
+    "entity_id": "GOI",
+    "title": "Goa Dabolim (GOI)"
+  },
+  "mopa": {
+    "entity_id": "MQJ",
+    "title": "Moma (MQJ)"
+  },
+  "leh": {
+    "entity_id": "IXL",
+    "title": "Leh (IXL)"
+  },
+  "kochi": {
+    "entity_id": "COK",
+    "title": "Kochi (COK)"
+  },
+  "kolkata": {
+    "entity_id": "CCU",
+    "title": "Kolkata (CCU)"
+  },
+  "bengaluru": {
+    "entity_id": "BLR",
+    "title": "Bengaluru (BLR)"
+  },
+  "bangalore": {
+    "entity_id": "BLR",
+    "title": "Bengaluru (BLR)"
+  }
+}

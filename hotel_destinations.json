@@ -1,0 +1,57 @@
+{
+  "chennai": {
+    "dest_id": "-2103041",
+    "search_type": "CITY",
+    "title": "Chennai"
+  },
+  "puri": {
+    "dest_id": "-2108407",
+    "search_type": "CITY",
+    "title": "Puri"
+  },
+  "mumbai": {
+    "dest_id": "-2092174",
+    "search_type": "CITY",
+    "title": "Mumbai"
+  },
+  "goa": {
+    "dest_id": "-1855359",
+    "search_type": null,
+    "title": ""
+  },
+  "panaji": {
+    "dest_id": "-2106977",
+    "search_type": "CITY",
+    "title": "Panaji"
+  },
+  "leh": {
+    "dest_id": "-2102590",
+    "search_type": "CITY",
+    "title": "Leh"
+  },
+  "kochi": {
+    "dest_id": "-2093645",
+    "search_type": "CITY",
+    "title": "Cochin"
+  },
+  "kolkata": {
+    "dest_id": "-2092511",
+    "search_type": "CITY",
+    "title": "Kolkata"
+  },
+  "daman": {
+    "dest_id": "-2093903",
+    "search_type": "CITY",
+    "title": "Daman"
+  },
+  "bengaluru": {
+    "dest_id": "316377",
+    "search_type": null,
+    "title": ""
+  },
+  "bangalore": {
+    "dest_id": "-2090174",
+    "search_type": "CITY",
+    "title": "Bangalore"
+  }
+}

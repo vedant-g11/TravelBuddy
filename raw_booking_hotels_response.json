@@ -1,0 +1,1287 @@
+{
+  "status": true,
+  "message": "Success",
+  "timestamp": 1760169809375,
+  "data": {
+    "hotels": [
+      {
+        "hotel_id": 171931,
+        "accessibilityLabel": "The Lalit Mumbai.\n5 out of 5 stars.\nThis is a Preferred property.\n7.9 Good 1613 reviews.\n‎Western Suburbs‬ • ‎3.2 km from downtown‬.\nMobile-only price.\n Entire apartment – 171 m² : 3 beds • 2 bedrooms • 1 living room • 2 bathrooms.\nOriginal price 132000 INR. Current price 100980 INR..\n+18176 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "reviewScoreWord": "Good",
+          "wishlistName": "Mumbai",
+          "currency": "INR",
+          "mainPhotoId": 18068240,
+          "reviewScore": 7.9,
+          "accuratePropertyClass": 5,
+          "ufi": -2092174,
+          "rankingPosition": 0,
+          "countryCode": "in",
+          "checkinDate": "2025-10-18",
+          "name": "The Lalit Mumbai",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/18068240.jpg?k=0655f35ba94d8c77508b045ba8f30d21445a321ff6e3e33a5ccda85de55f32e3&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/18068240.jpg?k=0655f35ba94d8c77508b045ba8f30d21445a321ff6e3e33a5ccda85de55f32e3&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/18068240.jpg?k=0655f35ba94d8c77508b045ba8f30d21445a321ff6e3e33a5ccda85de55f32e3&o="
+          ],
+          "position": 0,
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "12:00"
+          },
+          "reviewCount": 1613,
+          "checkoutDate": "2025-10-21",
+          "latitude": 19.1048648045988,
+          "id": 171931,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "propertyClass": 5,
+          "isFirstPage": true,
+          "priceBreakdown": {
+            "grossPrice": {
+              "value": 100980,
+              "currency": "INR"
+            },
+            "taxExceptions": [],
+            "benefitBadges": [
+              {
+                "explanation": "Mobile-only price",
+                "variant": "constructive",
+                "identifier": "Mobile Rate",
+                "text": "Mobile-only price"
+              }
+            ],
+            "strikethroughPrice": {
+              "value": 132000,
+              "currency": "INR"
+            },
+            "excludedPrice": {
+              "value": 18176.4007,
+              "currency": "INR"
+            }
+          },
+          "optOutFromGalleryChanges": 0,
+          "blockIds": [
+            "17193121_415072048_4_41_0"
+          ],
+          "qualityClass": 0,
+          "longitude": 72.8755974769592,
+          "isPreferred": true
+        }
+      },
+      {
+        "hotel_id": 9028032,
+        "accessibilityLabel": "Bloom Boutique - Bandra.\n3 out of 5 stars.\n8.5 Very Good 902 reviews.\n‎Bandra‬ • ‎5.1 km from downtown‬\n‎1.5 km from beach‬.\nBreakfast included.\n Hotel room : 2 beds.\n43875 INR.\n+7898 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "checkoutDate": "2025-10-21",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/412912369.jpg?k=193a338455a05211d6020d54430d54f42868e6ce2767ebd728865d19721bf6fa&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/412912369.jpg?k=193a338455a05211d6020d54430d54f42868e6ce2767ebd728865d19721bf6fa&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/412912369.jpg?k=193a338455a05211d6020d54430d54f42868e6ce2767ebd728865d19721bf6fa&o="
+          ],
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "11:00"
+          },
+          "reviewCount": 902,
+          "position": 1,
+          "countryCode": "in",
+          "rankingPosition": 1,
+          "name": "Bloom Boutique - Bandra",
+          "checkinDate": "2025-10-18",
+          "ufi": -2092174,
+          "accuratePropertyClass": 3,
+          "reviewScore": 8.5,
+          "wishlistName": "Mumbai",
+          "currency": "INR",
+          "mainPhotoId": 412912369,
+          "reviewScoreWord": "Very Good",
+          "longitude": 72.830237,
+          "qualityClass": 0,
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "benefitBadges": [],
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 43875,
+              "currency": "INR"
+            },
+            "excludedPrice": {
+              "value": 7897.5003,
+              "currency": "INR"
+            }
+          },
+          "blockIds": [
+            "902803202_397121274_3_1_0_1173307"
+          ],
+          "isFirstPage": true,
+          "propertyClass": 3,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "id": 9028032,
+          "latitude": 19.066794
+        }
+      },
+      {
+        "hotel_id": 74722,
+        "accessibilityLabel": "Taj Lands End.\n5 out of 5 stars.\nThis is a Preferred property.\n8.4 Very Good 2950 reviews.\n‎Bandra‬ • ‎7.1 km from downtown‬\n‎1.9 km from beach‬.\n Private suite – 63 m² : 1 bed • 1 bedroom • 1 living room • 2 bathrooms.\n192375 INR.\n+34628 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "latitude": 19.0437067461031,
+          "id": 74722,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "qualityClass": 0,
+          "longitude": 72.8190377354622,
+          "isPreferred": true,
+          "propertyClass": 5,
+          "isFirstPage": true,
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 192375,
+              "currency": "INR"
+            },
+            "benefitBadges": [],
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 34627.5014
+            }
+          },
+          "blockIds": [
+            "7472207_364461997_3_41_0"
+          ],
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "mainPhotoId": 13800549,
+          "reviewScore": 8.4,
+          "reviewScoreWord": "Very Good",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/13800549.jpg?k=2239f273986987fa71ef3c94ab6f127feb2b859ab63f057980c074689c62c04c&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/13800549.jpg?k=2239f273986987fa71ef3c94ab6f127feb2b859ab63f057980c074689c62c04c&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/13800549.jpg?k=2239f273986987fa71ef3c94ab6f127feb2b859ab63f057980c074689c62c04c&o="
+          ],
+          "position": 2,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 2950,
+          "checkoutDate": "2025-10-21",
+          "accuratePropertyClass": 5,
+          "ufi": -2092174,
+          "rankingPosition": 2,
+          "countryCode": "in",
+          "checkinDate": "2025-10-18",
+          "name": "Taj Lands End"
+        }
+      },
+      {
+        "hotel_id": 274997,
+        "accessibilityLabel": "Grand Residency Hotel & Serviced Apartments.\n4 out of 5 stars.\nThis is a Preferred property.\n6.8 Pleasant 400 reviews.\n‎Bandra‬ • ‎5 km from downtown‬\n‎1.8 km from beach‬.\nLate Escape Deal.\nBreakfast included.\n Entire studio – 37 m² : 1 bed • 1 bedroom • 1 bathroom.\nOriginal price 57497 INR. Current price 43123 INR..\n+7762 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "longitude": 72.8325238823891,
+          "qualityClass": 0,
+          "isPreferred": true,
+          "isFirstPage": true,
+          "propertyClass": 4,
+          "blockIds": [
+            "27499702_336343283_3_1_0"
+          ],
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "grossPrice": {
+              "currency": "INR",
+              "value": 43122.75
+            },
+            "taxExceptions": [],
+            "benefitBadges": [
+              {
+                "explanation": "Late Escape Deal",
+                "variant": "constructive",
+                "identifier": "Late Escape Campaign",
+                "text": "Late Escape Deal"
+              }
+            ],
+            "strikethroughPrice": {
+              "value": 57497,
+              "currency": "INR"
+            },
+            "excludedPrice": {
+              "value": 7762.0953,
+              "currency": "INR"
+            }
+          },
+          "latitude": 19.0615905755901,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "id": 274997,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 400,
+          "position": 3,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/81595285.jpg?k=96c0c716695a9b26ef9383955532f8cdc4408ad2c318485524ef9100a9610e2b&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/81595285.jpg?k=96c0c716695a9b26ef9383955532f8cdc4408ad2c318485524ef9100a9610e2b&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/81595285.jpg?k=96c0c716695a9b26ef9383955532f8cdc4408ad2c318485524ef9100a9610e2b&o="
+          ],
+          "checkoutDate": "2025-10-21",
+          "ufi": -2092174,
+          "accuratePropertyClass": 4,
+          "name": "Grand Residency Hotel & Serviced Apartments",
+          "checkinDate": "2025-10-18",
+          "countryCode": "in",
+          "rankingPosition": 3,
+          "mainPhotoId": 81595285,
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "reviewScore": 6.8,
+          "reviewScoreWord": "Pleasant"
+        }
+      },
+      {
+        "hotel_id": 390419,
+        "accessibilityLabel": "Grand Hyatt Mumbai Hotel and Residences.\n5 out of 5 stars.\nThis is a Preferred property.\n8.3 Very Good 1625 reviews.\n‎Santacruz‬ • ‎2.8 km from downtown‬\n‎2.8 km from beach‬.\n Entire apartment – 72 m² : 1 bed • 1 bedroom • 1 bathroom.\n56100 INR.\n+10098 INR taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "latitude": 19.0767956376696,
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "15:00"
+          },
+          "id": 390419,
+          "longitude": 72.851240336895,
+          "qualityClass": 0,
+          "isPreferred": true,
+          "isFirstPage": true,
+          "propertyClass": 5,
+          "blockIds": [
+            "39041921_285745641_3_41_0_552415"
+          ],
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "grossPrice": {
+              "currency": "INR",
+              "value": 56100
+            },
+            "taxExceptions": [],
+            "benefitBadges": [],
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 10098.0004
+            }
+          },
+          "mainPhotoId": 724385505,
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "reviewScore": 8.3,
+          "reviewScoreWord": "Very Good",
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 1625,
+          "position": 4,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/724385505.jpg?k=474dab6e7b1b1362de7602ee17170323b32760dde261e0ea2430277c38eb7014&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/724385505.jpg?k=474dab6e7b1b1362de7602ee17170323b32760dde261e0ea2430277c38eb7014&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/724385505.jpg?k=474dab6e7b1b1362de7602ee17170323b32760dde261e0ea2430277c38eb7014&o="
+          ],
+          "checkoutDate": "2025-10-21",
+          "ufi": -2092174,
+          "accuratePropertyClass": 5,
+          "name": "Grand Hyatt Mumbai Hotel and Residences",
+          "checkinDate": "2025-10-18",
+          "countryCode": "in",
+          "rankingPosition": 4
+        }
+      },
+      {
+        "hotel_id": 1548237,
+        "accessibilityLabel": "Taj Santacruz.\n5 out of 5 stars.\nThis is a Preferred property.\n8.9 Excellent 2182 reviews.\n‎3.1 km from downtown‬.\n Hotel room : 1 bed.\n40050 INR.\n+7209 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "reviewScore": 8.9,
+          "wishlistName": "Mumbai",
+          "currency": "INR",
+          "mainPhotoId": 125011716,
+          "reviewScoreWord": "Excellent",
+          "checkoutDate": "2025-10-21",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/125011716.jpg?k=a11b2cf7938b3214652ec26dbe0a51850850e41270bf9a43e986e3d3de848748&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/125011716.jpg?k=a11b2cf7938b3214652ec26dbe0a51850850e41270bf9a43e986e3d3de848748&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/125011716.jpg?k=a11b2cf7938b3214652ec26dbe0a51850850e41270bf9a43e986e3d3de848748&o="
+          ],
+          "position": 5,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 2182,
+          "rankingPosition": 5,
+          "countryCode": "in",
+          "checkinDate": "2025-10-18",
+          "name": "Taj Santacruz",
+          "accuratePropertyClass": 5,
+          "ufi": -2092174,
+          "id": 1548237,
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          },
+          "latitude": 19.0921868701275,
+          "isPreferred": true,
+          "qualityClass": 0,
+          "longitude": 72.853407561779,
+          "priceBreakdown": {
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 7209.0003
+            },
+            "benefitBadges": [],
+            "grossPrice": {
+              "currency": "INR",
+              "value": 40050
+            },
+            "taxExceptions": []
+          },
+          "optOutFromGalleryChanges": 1,
+          "blockIds": [
+            "154823707_406992302_3_34_0"
+          ],
+          "propertyClass": 5,
+          "isFirstPage": true
+        }
+      },
+      {
+        "hotel_id": 12739528,
+        "accessibilityLabel": "Esquire Hotel Near BKC Mumbai.\n3 out of 5 stars.\n6.3 Pleasant 95 reviews.\n‎Bandra Kurla Complex‬ • ‎2.7 km from downtown‬.\n Hotel room : 2 beds.\nOriginal price 21600 INR. Current price 15120 INR..\n+756 INR taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/597205996.jpg?k=80c0ab89431fb076d67e716fc8f3bcba021b0b4e912aac2160355d359b7e6544&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/597205996.jpg?k=80c0ab89431fb076d67e716fc8f3bcba021b0b4e912aac2160355d359b7e6544&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/597205996.jpg?k=80c0ab89431fb076d67e716fc8f3bcba021b0b4e912aac2160355d359b7e6544&o="
+          ],
+          "position": 6,
+          "checkout": {
+            "fromTime": "11:00",
+            "untilTime": "11:30"
+          },
+          "reviewCount": 95,
+          "checkoutDate": "2025-10-21",
+          "accuratePropertyClass": 3,
+          "ufi": -2092174,
+          "rankingPosition": 6,
+          "countryCode": "in",
+          "checkinDate": "2025-10-18",
+          "name": "Esquire Hotel Near BKC Mumbai",
+          "wishlistName": "Mumbai",
+          "currency": "INR",
+          "mainPhotoId": 597205996,
+          "reviewScore": 6.3,
+          "reviewScoreWord": "Pleasant",
+          "qualityClass": 0,
+          "longitude": 72.8678090669318,
+          "propertyClass": 3,
+          "isFirstPage": true,
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "excludedPrice": {
+              "value": 756,
+              "currency": "INR"
+            },
+            "strikethroughPrice": {
+              "value": 21600,
+              "currency": "INR"
+            },
+            "benefitBadges": [],
+            "grossPrice": {
+              "value": 15120,
+              "currency": "INR"
+            },
+            "taxExceptions": []
+          },
+          "blockIds": [
+            "1273952804_405481415_0_42_0"
+          ],
+          "latitude": 19.0538379564793,
+          "id": 12739528,
+          "checkin": {
+            "fromTime": "13:00",
+            "untilTime": "00:00"
+          }
+        }
+      },
+      {
+        "hotel_id": 294086,
+        "accessibilityLabel": "Sofitel Mumbai BKC.\n5 out of 5 stars.\nThis is a Preferred property.\n8.4 Very Good 1542 reviews.\n‎Bandra‬ • ‎1.3 km from downtown‬.\nMobile-only price.\n Private suite : 1 bed.\nOriginal price 96000 INR. Current price 87300 INR..\n+15714 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "reviewScoreWord": "Very Good",
+          "reviewScore": 8.4,
+          "mainPhotoId": 759725198,
+          "wishlistName": "Mumbai",
+          "currency": "INR",
+          "checkinDate": "2025-10-18",
+          "name": "Sofitel Mumbai BKC",
+          "rankingPosition": 7,
+          "countryCode": "in",
+          "accuratePropertyClass": 5,
+          "ufi": -2092174,
+          "checkoutDate": "2025-10-21",
+          "position": 7,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 1542,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/759725198.jpg?k=0572b7d3914fb7f4ea3f27ded456d140b10bbe17217eeaa02f4ff823973a1f73&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/759725198.jpg?k=0572b7d3914fb7f4ea3f27ded456d140b10bbe17217eeaa02f4ff823973a1f73&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/759725198.jpg?k=0572b7d3914fb7f4ea3f27ded456d140b10bbe17217eeaa02f4ff823973a1f73&o="
+          ],
+          "id": 294086,
+          "checkin": {
+            "fromTime": "15:00",
+            "untilTime": "00:00"
+          },
+          "latitude": 19.0675024126694,
+          "blockIds": [
+            "29408614_392465005_3_42_0"
+          ],
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 15714.0006
+            },
+            "strikethroughPrice": {
+              "value": 96000,
+              "currency": "INR"
+            },
+            "benefitBadges": [
+              {
+                "text": "Mobile-only price",
+                "identifier": "Mobile Rate",
+                "explanation": "Mobile-only price",
+                "variant": "constructive"
+              }
+            ],
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 87300,
+              "currency": "INR"
+            }
+          },
+          "propertyClass": 5,
+          "isFirstPage": true,
+          "isPreferred": true,
+          "qualityClass": 0,
+          "longitude": 72.869256734848
+        }
+      },
+      {
+        "hotel_id": 9928916,
+        "accessibilityLabel": "Arnna-Goregaon.\n4 out of 5 stars.\nThis is a Preferred property.\n7.6 Good 678 reviews.\n‎Western Suburbs‬ • ‎9.1 km from downtown‬.\nBreakfast included.\n Hotel room : 1 bed.\n22658 INR.\n+4078 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "reviewScoreWord": "Good",
+          "reviewScore": 7.6,
+          "wishlistName": "Mumbai",
+          "currency": "INR",
+          "mainPhotoId": 475216722,
+          "rankingPosition": 8,
+          "countryCode": "in",
+          "checkinDate": "2025-10-18",
+          "name": "Arnna-Goregaon",
+          "accuratePropertyClass": 4,
+          "ufi": -2092174,
+          "checkoutDate": "2025-10-21",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/475216722.jpg?k=2a0a83a69467b00746a82eb7530cda37553169104267a64305dbe15fc0f6f968&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/475216722.jpg?k=2a0a83a69467b00746a82eb7530cda37553169104267a64305dbe15fc0f6f968&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/475216722.jpg?k=2a0a83a69467b00746a82eb7530cda37553169104267a64305dbe15fc0f6f968&o="
+          ],
+          "position": 8,
+          "checkout": {
+            "untilTime": "12:30",
+            "fromTime": "12:00"
+          },
+          "reviewCount": 678,
+          "id": 9928916,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "latitude": 19.153863,
+          "priceBreakdown": {
+            "grossPrice": {
+              "value": 22657.5,
+              "currency": "INR"
+            },
+            "taxExceptions": [],
+            "benefitBadges": [],
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 4078.3502
+            }
+          },
+          "optOutFromGalleryChanges": 1,
+          "blockIds": [
+            "992891603_386196946_3_1_0"
+          ],
+          "propertyClass": 4,
+          "isFirstPage": true,
+          "isPreferred": true,
+          "qualityClass": 0,
+          "longitude": 72.85137
+        }
+      },
+      {
+        "hotel_id": 12858826,
+        "accessibilityLabel": "Orbit Serviced Apartments.\n4 out of 5 for property rating.\nThis is a Preferred Plus property.\n9.5 Exceptional 45 reviews.\n‎Khar‬ • ‎4.4 km from downtown‬\n‎1.7 km from beach‬.\n Entire apartment – 65 m² : 2 beds • 2 bedrooms • 1 living room • 2 bathrooms.\n53340 INR.\n+9601 INR taxes and charges.\nNo prepayment needed.",
+        "property": {
+          "checkoutDate": "2025-10-21",
+          "position": 9,
+          "checkout": {
+            "fromTime": "09:30",
+            "untilTime": "10:00"
+          },
+          "reviewCount": 45,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/702374427.jpg?k=0e2921fc152de9879187d5d46ebd982c517087b96ffb1d6204938960ceeafe10&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/702374427.jpg?k=0e2921fc152de9879187d5d46ebd982c517087b96ffb1d6204938960ceeafe10&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/702374427.jpg?k=0e2921fc152de9879187d5d46ebd982c517087b96ffb1d6204938960ceeafe10&o="
+          ],
+          "checkinDate": "2025-10-18",
+          "name": "Orbit Serviced Apartments",
+          "rankingPosition": 9,
+          "countryCode": "in",
+          "accuratePropertyClass": 0,
+          "ufi": -2092174,
+          "reviewScore": 9.5,
+          "isPreferredPlus": true,
+          "mainPhotoId": 702374427,
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "reviewScoreWord": "Exceptional",
+          "isPreferred": true,
+          "qualityClass": 4,
+          "longitude": 72.8366535565953,
+          "blockIds": [
+            "1285882602_405621478_4_0_0"
+          ],
+          "optOutFromGalleryChanges": 1,
+          "priceBreakdown": {
+            "benefitBadges": [],
+            "grossPrice": {
+              "currency": "INR",
+              "value": 53340
+            },
+            "taxExceptions": [],
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 9601.2004
+            }
+          },
+          "propertyClass": 0,
+          "isFirstPage": true,
+          "id": 12858826,
+          "checkin": {
+            "untilTime": "23:30",
+            "fromTime": "12:00"
+          },
+          "latitude": 19.0699602304448
+        }
+      },
+      {
+        "hotel_id": 293440,
+        "accessibilityLabel": "Four Seasons Hotel Mumbai.\n5 out of 5 stars.\nThis is a Preferred property.\n8.8 Excellent 697 reviews.\n‎Worli‬ • ‎10.9 km from downtown‬.\n Hotel room : 1 bed.\n187000 INR.\n+33660 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/34412063.jpg?k=f43279d45409734343fd5b8787a22ac9a1b2a499ef7bd58b53235faa51ba4778&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/34412063.jpg?k=f43279d45409734343fd5b8787a22ac9a1b2a499ef7bd58b53235faa51ba4778&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/34412063.jpg?k=f43279d45409734343fd5b8787a22ac9a1b2a499ef7bd58b53235faa51ba4778&o="
+          ],
+          "position": 10,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 697,
+          "checkoutDate": "2025-10-21",
+          "accuratePropertyClass": 5,
+          "ufi": -2092174,
+          "rankingPosition": 10,
+          "countryCode": "in",
+          "checkinDate": "2025-10-18",
+          "name": "Four Seasons Hotel Mumbai",
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "mainPhotoId": 34412063,
+          "reviewScore": 8.8,
+          "reviewScoreWord": "Excellent",
+          "qualityClass": 0,
+          "longitude": 72.8201830387115,
+          "isPreferred": true,
+          "propertyClass": 5,
+          "isFirstPage": true,
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 187000,
+              "currency": "INR"
+            },
+            "benefitBadges": [],
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 33660.0013
+            }
+          },
+          "optOutFromGalleryChanges": 0,
+          "blockIds": [
+            "29344012_407884527_2_41_0_1144333"
+          ],
+          "latitude": 18.9939393054408,
+          "id": 293440,
+          "checkin": {
+            "fromTime": "15:00",
+            "untilTime": "00:00"
+          }
+        }
+      },
+      {
+        "hotel_id": 8778629,
+        "accessibilityLabel": "Hotel Ariana Residency.\n4 out of 5 stars.\nThis is a Preferred Plus property.\n7.2 Good 625 reviews.\n‎Western Suburbs‬ • ‎7.4 km from downtown‬\n‎1.5 km from beach‬.\n Hotel room : 1 bed.\nOriginal price 22297 INR. Current price 16182 INR..\n+809 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "isFirstPage": true,
+          "propertyClass": 4,
+          "priceBreakdown": {
+            "strikethroughPrice": {
+              "currency": "INR",
+              "value": 22297
+            },
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 809.098
+            },
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 16181.96,
+              "currency": "INR"
+            },
+            "benefitBadges": []
+          },
+          "optOutFromGalleryChanges": 0,
+          "blockIds": [
+            "877862903_386352140_2_2_66520453480448"
+          ],
+          "longitude": 72.8326159372177,
+          "qualityClass": 0,
+          "isPreferred": true,
+          "latitude": 19.1275934612682,
+          "checkin": {
+            "fromTime": "12:00",
+            "untilTime": "00:00"
+          },
+          "id": 8778629,
+          "ufi": -2092174,
+          "accuratePropertyClass": 4,
+          "countryCode": "in",
+          "rankingPosition": 11,
+          "name": "Hotel Ariana Residency",
+          "checkinDate": "2025-10-18",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/392019082.jpg?k=d825a25be93ddb1a2bc16e0fdb573ec8bcb9ed69e286890b207ca558748dca32&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/392019082.jpg?k=d825a25be93ddb1a2bc16e0fdb573ec8bcb9ed69e286890b207ca558748dca32&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/392019082.jpg?k=d825a25be93ddb1a2bc16e0fdb573ec8bcb9ed69e286890b207ca558748dca32&o="
+          ],
+          "checkout": {
+            "untilTime": "11:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 625,
+          "position": 11,
+          "checkoutDate": "2025-10-21",
+          "reviewScoreWord": "Good",
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "mainPhotoId": 392019082,
+          "isPreferredPlus": true,
+          "reviewScore": 7.2
+        }
+      },
+      {
+        "hotel_id": 420487,
+        "accessibilityLabel": "The Resort.\n4 out of 5 stars.\nThis is a Preferred property.\n7.9 Good 857 reviews.\n‎Western Suburbs‬ • ‎13.8 km from downtown‬\n‎Beachfront‬.\nBreakfast included.\n Private suite – 133 m² : 3 beds • 2 bedrooms • 1 living room • 2 bathrooms.\nOriginal price 161997 INR. Current price 153897 INR..\n+27701 INR taxes and charges.",
+        "property": {
+          "isPreferred": true,
+          "longitude": 72.7960512042046,
+          "qualityClass": 0,
+          "blockIds": [
+            "42048708_88881758_4_41_0_830697"
+          ],
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 153897.15,
+              "currency": "INR"
+            },
+            "benefitBadges": [],
+            "strikethroughPrice": {
+              "currency": "INR",
+              "value": 161997
+            },
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 27701.4881
+            }
+          },
+          "optOutFromGalleryChanges": 0,
+          "isFirstPage": true,
+          "propertyClass": 4,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "id": 420487,
+          "latitude": 19.1733980241533,
+          "checkoutDate": "2025-10-21",
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "11:00"
+          },
+          "reviewCount": 857,
+          "position": 12,
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/550249154.jpg?k=2d296f157c541e17ef5c3768c17e99005b72384640971cc6adb118d1402d0963&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/550249154.jpg?k=2d296f157c541e17ef5c3768c17e99005b72384640971cc6adb118d1402d0963&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/550249154.jpg?k=2d296f157c541e17ef5c3768c17e99005b72384640971cc6adb118d1402d0963&o="
+          ],
+          "name": "The Resort",
+          "checkinDate": "2025-10-18",
+          "countryCode": "in",
+          "rankingPosition": 12,
+          "ufi": -2092174,
+          "accuratePropertyClass": 4,
+          "reviewScore": 7.9,
+          "mainPhotoId": 550249154,
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "reviewScoreWord": "Good"
+        }
+      },
+      {
+        "hotel_id": 13402616,
+        "accessibilityLabel": "OSI Apartments Powai.\n4 out of 5 for property rating.\nThis is a Preferred property.\n8.1 Very Good 66 reviews.\n‎Powai‬ • ‎4.7 km from downtown‬.\n Entire apartment – 54 m² : 3 beds • 2 bedrooms • 1 living room • 2 bathrooms.\n14000 INR.\n+700 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "position": 13,
+          "reviewCount": 66,
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "11:00"
+          },
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/635225594.jpg?k=5a20e9fa7cf47f8a351a3e31b53a36170a02ebdb54c88e12c34c3fac4202efe5&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/635225594.jpg?k=5a20e9fa7cf47f8a351a3e31b53a36170a02ebdb54c88e12c34c3fac4202efe5&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/635225594.jpg?k=5a20e9fa7cf47f8a351a3e31b53a36170a02ebdb54c88e12c34c3fac4202efe5&o="
+          ],
+          "checkoutDate": "2025-10-21",
+          "accuratePropertyClass": 0,
+          "ufi": -2092174,
+          "checkinDate": "2025-10-18",
+          "name": "OSI Apartments Powai",
+          "rankingPosition": 13,
+          "countryCode": "in",
+          "mainPhotoId": 635225594,
+          "wishlistName": "Mumbai",
+          "currency": "INR",
+          "reviewScore": 8.1,
+          "reviewScoreWord": "Very Good",
+          "qualityClass": 4,
+          "longitude": 72.8911569493315,
+          "isPreferred": true,
+          "propertyClass": 0,
+          "isFirstPage": true,
+          "blockIds": [
+            "1340261601_406504862_4_0_0"
+          ],
+          "priceBreakdown": {
+            "benefitBadges": [],
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 14000,
+              "currency": "INR"
+            },
+            "excludedPrice": {
+              "value": 700,
+              "currency": "INR"
+            }
+          },
+          "optOutFromGalleryChanges": 1,
+          "latitude": 19.1159553920496,
+          "id": 13402616,
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          }
+        }
+      },
+      {
+        "hotel_id": 10679861,
+        "accessibilityLabel": "Aurika, Mumbai International Airport - Luxury by Lemon Tree Hotels.\n5 out of 5 stars.\nThis is a Preferred property.\n8.5 Very Good 1157 reviews.\n‎Western Suburbs‬ • ‎3.4 km from downtown‬.\n Hotel room : 1 bed.\nOriginal price 21033 INR. Current price 16826 INR..\n+2827 INR taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "reviewScoreWord": "Very Good",
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "mainPhotoId": 530661047,
+          "reviewScore": 8.5,
+          "ufi": -2092174,
+          "accuratePropertyClass": 5,
+          "countryCode": "in",
+          "rankingPosition": 14,
+          "name": "Aurika, Mumbai International Airport - Luxury by Lemon Tree Hotels",
+          "checkinDate": "2025-10-18",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/530661047.jpg?k=d782b16d5d3862daac3568e3f0fd1ea8f8fae182f694fb4f5cf80602baa4452e&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/530661047.jpg?k=d782b16d5d3862daac3568e3f0fd1ea8f8fae182f694fb4f5cf80602baa4452e&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/530661047.jpg?k=d782b16d5d3862daac3568e3f0fd1ea8f8fae182f694fb4f5cf80602baa4452e&o="
+          ],
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 1157,
+          "position": 14,
+          "checkoutDate": "2025-10-21",
+          "latitude": 19.103475020193,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "id": 10679861,
+          "isFirstPage": true,
+          "propertyClass": 5,
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "INR",
+              "value": 16826.4
+            },
+            "benefitBadges": [],
+            "strikethroughPrice": {
+              "value": 21033,
+              "currency": "INR"
+            },
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 2826.8352
+            }
+          },
+          "optOutFromGalleryChanges": 0,
+          "blockIds": [
+            "1067986101_418806913_2_0_0_1187750"
+          ],
+          "longitude": 72.862584318455,
+          "qualityClass": 0,
+          "isPreferred": true
+        }
+      },
+      {
+        "hotel_id": 350329,
+        "accessibilityLabel": "Grand Hotel Mumbai - Ballard Estate, Fort.\n3 out of 5 stars.\nThis is a Preferred property.\n7.2 Good 534 reviews.\n‎In downtown‬.\n Hotel room : 2 beds.\n44550 INR.\n+8019 INR taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "reviewScore": 7.2,
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "mainPhotoId": 309179823,
+          "reviewScoreWord": "Good",
+          "checkoutDate": "2025-10-21",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/309179823.jpg?k=53b55d5d5014e77e4629c97d3232f10512c5cdd8ec11bac91946ca4caac3dd19&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/309179823.jpg?k=53b55d5d5014e77e4629c97d3232f10512c5cdd8ec11bac91946ca4caac3dd19&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/309179823.jpg?k=53b55d5d5014e77e4629c97d3232f10512c5cdd8ec11bac91946ca4caac3dd19&o="
+          ],
+          "position": 15,
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 534,
+          "rankingPosition": 15,
+          "countryCode": "in",
+          "checkinDate": "2025-10-18",
+          "name": "Grand Hotel Mumbai - Ballard Estate, Fort",
+          "accuratePropertyClass": 3,
+          "ufi": -2092174,
+          "id": 350329,
+          "checkin": {
+            "untilTime": "00:00",
+            "fromTime": "14:00"
+          },
+          "latitude": 18.9362847065073,
+          "isPreferred": true,
+          "qualityClass": 0,
+          "longitude": 72.8406912088394,
+          "priceBreakdown": {
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 8019.0003
+            },
+            "benefitBadges": [],
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 44550,
+              "currency": "INR"
+            }
+          },
+          "optOutFromGalleryChanges": 0,
+          "blockIds": [
+            "35032903_421423736_0_33_0"
+          ],
+          "propertyClass": 3,
+          "isFirstPage": true
+        }
+      },
+      {
+        "hotel_id": 5221734,
+        "accessibilityLabel": "Mumbai House Luxury Apartments Santacruz East, Mumbai.\n3 out of 5 for property rating.\nThis is a Preferred property.\n7.3 Good 218 reviews.\n‎Santacruz‬ • ‎3.6 km from downtown‬\n‎2 km from beach‬.\n Entire apartment – 70 m² : 2 beds • 2 bedrooms • 1 living room • 2 bathrooms.\nOriginal price 25520 INR. Current price 22968 INR..\n+4134 INR taxes and charges.\nFree cancellation.",
+        "property": {
+          "id": 5221734,
+          "checkin": {
+            "fromTime": "14:00",
+            "untilTime": "00:00"
+          },
+          "latitude": 19.0782044511525,
+          "isPreferred": true,
+          "qualityClass": 3,
+          "longitude": 72.8436590872498,
+          "blockIds": [
+            "522173403_414630281_0_2_0"
+          ],
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "strikethroughPrice": {
+              "currency": "INR",
+              "value": 25520
+            },
+            "excludedPrice": {
+              "value": 4134.2402,
+              "currency": "INR"
+            },
+            "grossPrice": {
+              "currency": "INR",
+              "value": 22968
+            },
+            "taxExceptions": [],
+            "benefitBadges": []
+          },
+          "propertyClass": 0,
+          "isFirstPage": true,
+          "reviewScore": 7.3,
+          "mainPhotoId": 215428231,
+          "wishlistName": "Mumbai",
+          "currency": "INR",
+          "reviewScoreWord": "Good",
+          "checkoutDate": "2025-10-21",
+          "position": 16,
+          "reviewCount": 218,
+          "checkout": {
+            "untilTime": "11:00",
+            "fromTime": "00:00"
+          },
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/215428231.jpg?k=8ae6cffc976dfe4c04c8aa43a09e977cb53d5750ce3241bb9ae99130e4a4b045&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/215428231.jpg?k=8ae6cffc976dfe4c04c8aa43a09e977cb53d5750ce3241bb9ae99130e4a4b045&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/215428231.jpg?k=8ae6cffc976dfe4c04c8aa43a09e977cb53d5750ce3241bb9ae99130e4a4b045&o="
+          ],
+          "checkinDate": "2025-10-18",
+          "name": "Mumbai House Luxury Apartments Santacruz East, Mumbai",
+          "rankingPosition": 16,
+          "countryCode": "in",
+          "accuratePropertyClass": 0,
+          "ufi": -2092174
+        }
+      },
+      {
+        "hotel_id": 14998564,
+        "accessibilityLabel": "The White 2 Rooms apt.\n‎Western Suburbs‬ • ‎5.8 km from downtown‬\n‎1.8 km from beach‬.\nNew to Booking.com.\n Entire apartment : 1 bed • 1 bedroom • 1 bathroom.\n15300 INR.\n+765 INR taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "latitude": 19.0629885,
+          "checkin": {
+            "untilTime": "21:00",
+            "fromTime": "13:00"
+          },
+          "id": 14998564,
+          "longitude": 72.8246353,
+          "qualityClass": 0,
+          "isFirstPage": true,
+          "propertyClass": 0,
+          "optOutFromGalleryChanges": 0,
+          "priceBreakdown": {
+            "excludedPrice": {
+              "value": 765,
+              "currency": "INR"
+            },
+            "benefitBadges": [],
+            "grossPrice": {
+              "value": 15300,
+              "currency": "INR"
+            },
+            "taxExceptions": []
+          },
+          "blockIds": [
+            "1499856401_421654511_4_0_0"
+          ],
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "mainPhotoId": 753724839,
+          "reviewScore": 0,
+          "reviewScoreWord": "",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/753724839.jpg?k=3e0b0055a3711fa62e00101d7e487ad77c9386ebcf7e87dfa6014a02d63c03e9&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/753724839.jpg?k=3e0b0055a3711fa62e00101d7e487ad77c9386ebcf7e87dfa6014a02d63c03e9&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/753724839.jpg?k=3e0b0055a3711fa62e00101d7e487ad77c9386ebcf7e87dfa6014a02d63c03e9&o="
+          ],
+          "reviewCount": 0,
+          "checkout": {
+            "fromTime": "00:00",
+            "untilTime": "10:00"
+          },
+          "position": 17,
+          "checkoutDate": "2025-10-21",
+          "ufi": -2092174,
+          "accuratePropertyClass": 0,
+          "countryCode": "in",
+          "rankingPosition": 17,
+          "name": "The White 2 Rooms apt",
+          "checkinDate": "2025-10-18"
+        }
+      },
+      {
+        "hotel_id": 13903194,
+        "accessibilityLabel": "Glitz Hotels Regal International - Nr International Airport Mumbai.\n3 out of 5 stars.\nThis is a Preferred property.\n5.8 Okay 7 reviews.\n‎Western Suburbs‬ • ‎3.7 km from downtown‬.\nMobile-only price.\n2 beds.\nOriginal price 18600 INR. Current price 16740 INR..\n+837 INR taxes and charges.\nFree cancellation.\nNo prepayment needed.",
+        "property": {
+          "checkinDate": "2025-10-18",
+          "name": "Glitz Hotels Regal International - Nr International Airport Mumbai",
+          "rankingPosition": 18,
+          "countryCode": "in",
+          "accuratePropertyClass": 3,
+          "ufi": -2092174,
+          "checkoutDate": "2025-10-21",
+          "position": 18,
+          "reviewCount": 7,
+          "checkout": {
+            "untilTime": "11:00",
+            "fromTime": "00:00"
+          },
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/670292341.jpg?k=ff779025a0957129ab8a580d8ef5914498c4e8b6431bc30c36438d0a80b7d39c&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/670292341.jpg?k=ff779025a0957129ab8a580d8ef5914498c4e8b6431bc30c36438d0a80b7d39c&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/670292341.jpg?k=ff779025a0957129ab8a580d8ef5914498c4e8b6431bc30c36438d0a80b7d39c&o="
+          ],
+          "reviewScoreWord": "Okay",
+          "reviewScore": 5.8,
+          "mainPhotoId": 670292341,
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "blockIds": [
+            "1390319403_411003253_4_2_0"
+          ],
+          "priceBreakdown": {
+            "taxExceptions": [],
+            "grossPrice": {
+              "value": 16740,
+              "currency": "INR"
+            },
+            "benefitBadges": [
+              {
+                "identifier": "Mobile Rate",
+                "variant": "constructive",
+                "explanation": "Mobile-only price",
+                "text": "Mobile-only price"
+              }
+            ],
+            "strikethroughPrice": {
+              "currency": "INR",
+              "value": 18600
+            },
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 837
+            }
+          },
+          "optOutFromGalleryChanges": 0,
+          "propertyClass": 3,
+          "isFirstPage": true,
+          "isPreferred": true,
+          "qualityClass": 0,
+          "longitude": 72.8607060907768,
+          "id": 13903194,
+          "checkin": {
+            "fromTime": "12:00",
+            "untilTime": "00:00"
+          },
+          "latitude": 19.1051098018332
+        }
+      },
+      {
+        "hotel_id": 191605,
+        "accessibilityLabel": "Novotel Mumbai Juhu Beach.\n5 out of 5 stars.\n6.2 Pleasant 1989 reviews.\n‎Juhu‬ • ‎6.7 km from downtown‬\n‎Beachfront‬.\n Private suite : 1 bed.\n58488 INR.\n+10528 INR taxes and charges.",
+        "property": {
+          "countryCode": "in",
+          "rankingPosition": 19,
+          "name": "Novotel Mumbai Juhu Beach",
+          "checkinDate": "2025-10-18",
+          "ufi": -2092174,
+          "accuratePropertyClass": 5,
+          "checkoutDate": "2025-10-21",
+          "photoUrls": [
+            "https://cf.bstatic.com/xdata/images/hotel/square500/759735996.jpg?k=6afadf0dc6d74f63cab240b34cc89e88b5015a477da64d354ccc6e66558cf167&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square1024/759735996.jpg?k=6afadf0dc6d74f63cab240b34cc89e88b5015a477da64d354ccc6e66558cf167&o=",
+            "https://cf.bstatic.com/xdata/images/hotel/square2000/759735996.jpg?k=6afadf0dc6d74f63cab240b34cc89e88b5015a477da64d354ccc6e66558cf167&o="
+          ],
+          "checkout": {
+            "untilTime": "12:00",
+            "fromTime": "00:00"
+          },
+          "reviewCount": 1989,
+          "position": 19,
+          "reviewScoreWord": "Pleasant",
+          "reviewScore": 6.2,
+          "currency": "INR",
+          "wishlistName": "Mumbai",
+          "mainPhotoId": 759735996,
+          "priceBreakdown": {
+            "benefitBadges": [],
+            "taxExceptions": [],
+            "grossPrice": {
+              "currency": "INR",
+              "value": 58488
+            },
+            "excludedPrice": {
+              "currency": "INR",
+              "value": 10527.8404
+            }
+          },
+          "optOutFromGalleryChanges": 0,
+          "blockIds": [
+            "19160521_335365096_3_34_0"
+          ],
+          "isFirstPage": true,
+          "propertyClass": 5,
+          "longitude": 72.8243981301785,
+          "qualityClass": 0,
+          "checkin": {
+            "fromTime": "15:00",
+            "untilTime": "00:00"
+          },
+          "id": 191605,
+          "latitude": 19.1085017376187
+        }
+      }
+    ],
+    "meta": [
+      {
+        "title": "920 properties"
+      }
+    ],
+    "appear": [
+      {
+        "component": {
+          "props": {
+            "fill": true,
+            "content": {
+              "props": {
+                "fitContentWidth": true,
+                "items": [
+                  {
+                    "props": {
+                      "component": {
+                        "props": {
+                          "spacing": "spacing_half",
+                          "items": [
+                            {
+                              "props": {
+                                "text": [
+                                  {
+                                    "font": "body_2",
+                                    "text": "Read more on how payments affect the order of listed properties"
+                                  },
+                                  {
+                                    "color": "foreground",
+                                    "text": "  ",
+                                    "font": "strong_2"
+                                  },
+                                  {
+                                    "font": "body_2",
+                                    "linkActions": [
+                                      {
+                                        "props": {
+                                          "url": "booking://webview?url=https%3A%2F%2Fm.booking.com%2Fgeneral.en-us.html%3Faid%3D332731%3Btmpl%3Ddocs%2Fterms-and-conditions"
+                                        }
+                                      }
+                                    ],
+                                    "text": "Learn more",
+                                    "color": "action_foreground"
+                                  }
+                                ]
+                              }
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  },
+                  {
+                    "props": {}
+                  },
+                  {
+                    "props": {
+                      "component": {
+                        "props": {
+                          "tertiaryTintedColor": "foreground",
+                          "variant": "tertiary_tinted",
+                          "icon": "close",
+                          "accessibilityLabel": "Close"
+                        }
+                      }
+                    }
+                  }
+                ]
+              }
+            }
+          }
+        },
+        "id": "cma"
+      },
+      {
+        "contentUrl": "https://mobile-apps.booking.com/json/mobile.saba?route_path=saba-chat-entrypoint&add_bh_info=1&add_genius_percentage_value=1&add_ribbon_text=1&affiliate_id=332731&arrival_date=2025-10-18&autoextend=1&booked_x_times_for_dates=1&booked_x_times_threshold=1&categories_filter_additional_data=&change_popularity_sort_option_copy_tag=1&change_sort_options_copy_tags=1&check_excluded_charge_or_tax=1&check_flexible_dates=1&check_is_candidate_wholesaler=1&currency_code=INR&dark_mode=1&deeplink_sec_since_click=168567.9046729803&departure_date=2025-10-21&dest_ids=-2092174&device_id=57d11ec8bad14e119e4c15a86202c23f&distance_unit=metric&dl_sr_adoption=1&dotd=2&exposure_api_version=2.17&fix_dotd=1&flex_window=0&generate_map_bounding_box=1&get_cny_campaign_banner=1&get_skiing_info=1&guest_qty=2&include_amazon_banner=1&include_apartment_config=1&include_badges_in_price_breakdown=1&include_beach_information=1&include_bh_quality_classification=1&include_block_ids=1&include_bsb_info=1&include_bwallet_hotel_eligibility=1&include_composite_breakdown=1&include_cpc_non_trader_copy=1&include_excluded_charges_detail=1&include_free_cancellation=1&include_genius_badge=1&include_last_reservation=1&include_nr_bookings_best_range_message=1&include_nr_bookings_today=1&include_offered_bed_types=1&include_preview_cards=1&include_rack_rate_savings=1&include_rtb=1&include_ski_information=1&languagecode=en-us&location_source=recents&mark_first_highlighted_hotel=1&min_saba_version=31&network_type=wifi&new_segments_carousel=1&offset=0&optimized_call=1&outcome=search_results&page_define_enabled=1&pref_match=0&reason=change_sort_options&remove_wishlist_padding=1&room_qty=1&rows=auto&saba=1&saba_payload_root=1&saba_version=50&sb_calendar_open=1&search_type=city&send_ranking_version=1&send_search_id=1&show_beach_filter_badge=1&show_city_distance=1&show_distance_to_beach=1&show_distance_to_nearest_public_transport=1&show_genius_free_breakfast=0&show_if_mobile_deal=1&show_negotiated_rates=1&show_no_prepayment=1&show_policy=1&show_review_score_breakdowns=1&show_selected_filter_values=1&show_soldout=1&sort_by=auto&sort_by_source=sort_options&sort_genius_new_copy=1&source=search_results&temperature_unit=c&travel_purpose=&unfiltered_count_enabled=1&units=metric&use_dest_based_list_creation=1&use_direct_payment=1&user_os=15.5&user_version=36.8-iphone&categories_filter=price%3A%3AINR-min-max&children_qty=2&children_age=0%2C17&page=search-results"
+      },
+      {
+        "component": {
+          "props": {
+            "text": "Get instant access to our Genius loyalty program and enjoy discounts at properties worldwide.",
+            "title": "Sign in and save money"
+          }
+        },
+        "id": "signin_now"
+      },
+      {
+        "component": {
+          "props": {
+            "title": "",
+            "text": "Properties with these icons have been awarded Booking.com's quality rating for homes"
+          }
+        },
+        "id": "banner_qualityrating"
+      }
+    ]
+  }
+}

@@ -1,0 +1,1540 @@
+{
+  "data": {
+    "context": {
+      "status": "incomplete",
+      "sessionId": "KLUv_SCN3QMA0sgdHrC5AQzDpFvymszasnuX0agAPWK7u_voSMocUwEgIQ0TIO92XtZV2tkMvSXHOR_X2c7xqfV2HYoiSSkAw1GTdVWEe5WxH_a_Zjn_uTX2WNZ72fYvjNGXHAHBnGzUG6QtXr7OPjunj_3RZ1vjhVbKZGgGpwCEZwgA",
+      "totalResults": 10
+    },
+    "itineraries": [
+      {
+        "id": "10075-2510210525--32213-0-9801-2510210635",
+        "price": {
+          "raw": 3176.0,
+          "formatted": "₹3,176",
+          "pricingOptionId": "gG-sxpDJH0rK"
+        },
+        "legs": [
+          {
+            "id": "10075-2510210525--32213-0-9801-2510210635",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 70,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T05:25:00",
+            "arrival": "2025-10-21T06:35:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32213,
+                  "alternateId": "49",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+                  "name": "IndiGo",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-9801-2510210525-2510210635--32213",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T05:25:00",
+                "arrival": "2025-10-21T06:35:00",
+                "durationInMinutes": 70,
+                "flightNumber": "6187",
+                "marketingCarrier": {
+                  "id": -32213,
+                  "name": "IndiGo",
+                  "alternateId": "49",
+                  "allianceId": 0,
+                  "displayCode": "6E"
+                },
+                "operatingCarrier": {
+                  "id": -32213,
+                  "name": "IndiGo",
+                  "alternateId": "49",
+                  "allianceId": 0,
+                  "displayCode": "6E"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 17.775768
+        },
+        "fareAttributes": {},
+        "tags": [
+          "second_cheapest",
+          "second_shortest"
+        ],
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.999
+      },
+      {
+        "id": "10075-2510211920--32213-0-9801-2510212025",
+        "price": {
+          "raw": 4468.0,
+          "formatted": "₹4,468",
+          "pricingOptionId": "1q87jDUt9JLp"
+        },
+        "legs": [
+          {
+            "id": "10075-2510211920--32213-0-9801-2510212025",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 65,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T19:20:00",
+            "arrival": "2025-10-21T20:25:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32213,
+                  "alternateId": "49",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+                  "name": "IndiGo",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-9801-2510211920-2510212025--32213",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T19:20:00",
+                "arrival": "2025-10-21T20:25:00",
+                "durationInMinutes": 65,
+                "flightNumber": "618",
+                "marketingCarrier": {
+                  "id": -32213,
+                  "name": "IndiGo",
+                  "alternateId": "49",
+                  "allianceId": 0,
+                  "displayCode": "6E"
+                },
+                "operatingCarrier": {
+                  "id": -32213,
+                  "name": "IndiGo",
+                  "alternateId": "49",
+                  "allianceId": 0,
+                  "displayCode": "6E"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "eco": {
+          "ecoContenderDelta": 8.286465
+        },
+        "fareAttributes": {},
+        "tags": [
+          "third_cheapest",
+          "shortest"
+        ],
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.61932
+      },
+      {
+        "id": "10075-2510210555--32672-0-9801-2510210715",
+        "price": {
+          "raw": 3159.5,
+          "formatted": "₹3,160",
+          "pricingOptionId": "kJJEsa2POSnK"
+        },
+        "legs": [
+          {
+            "id": "10075-2510210555--32672-0-9801-2510210715",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 80,
+            "stopCount": 0,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T05:55:00",
+            "arrival": "2025-10-21T07:15:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32672,
+                  "alternateId": "AI",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+                  "name": "Air India",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-9801-2510210555-2510210715--32672",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T05:55:00",
+                "arrival": "2025-10-21T07:15:00",
+                "durationInMinutes": 80,
+                "flightNumber": "2673",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "tags": [
+          "cheapest",
+          "third_shortest"
+        ],
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.47354
+      },
+      {
+        "id": "10075-2510211510--32672-1-9801-2510212010",
+        "price": {
+          "raw": 10221.0,
+          "formatted": "₹10,221",
+          "pricingOptionId": "ohJlfNupgBEk"
+        },
+        "legs": [
+          {
+            "id": "10075-2510211510--32672-1-9801-2510212010",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 300,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T15:10:00",
+            "arrival": "2025-10-21T20:10:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32672,
+                  "alternateId": "AI",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+                  "name": "Air India",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-10957-2510211510-2510211725--32672",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T15:10:00",
+                "arrival": "2025-10-21T17:25:00",
+                "durationInMinutes": 135,
+                "flightNumber": "2442",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              },
+              {
+                "id": "10957-9801-2510211825-2510212010--32672",
+                "origin": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T18:25:00",
+                "arrival": "2025-10-21T20:10:00",
+                "durationInMinutes": 105,
+                "flightNumber": "2681",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.179446
+      },
+      {
+        "id": "10075-2510211150--32672-1-9801-2510211700",
+        "price": {
+          "raw": 10221.0,
+          "formatted": "₹10,221",
+          "pricingOptionId": "0PuUv7s8nAoK"
+        },
+        "legs": [
+          {
+            "id": "10075-2510211150--32672-1-9801-2510211700",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 310,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T11:50:00",
+            "arrival": "2025-10-21T17:00:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32672,
+                  "alternateId": "AI",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+                  "name": "Air India",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-10957-2510211150-2510211405--32672",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T11:50:00",
+                "arrival": "2025-10-21T14:05:00",
+                "durationInMinutes": 135,
+                "flightNumber": "2419",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              },
+              {
+                "id": "10957-9801-2510211500-2510211700--32672",
+                "origin": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T15:00:00",
+                "arrival": "2025-10-21T17:00:00",
+                "durationInMinutes": 120,
+                "flightNumber": "2866",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.1712
+      },
+      {
+        "id": "10075-2510211440--32672-1-9801-2510212010",
+        "price": {
+          "raw": 10449.0,
+          "formatted": "₹10,449",
+          "pricingOptionId": "an3vR6aAWS57"
+        },
+        "legs": [
+          {
+            "id": "10075-2510211440--32672-1-9801-2510212010",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 330,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T14:40:00",
+            "arrival": "2025-10-21T20:10:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32672,
+                  "alternateId": "AI",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+                  "name": "Air India",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-10957-2510211440-2510211655--32672",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T14:40:00",
+                "arrival": "2025-10-21T16:55:00",
+                "durationInMinutes": 135,
+                "flightNumber": "2944",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              },
+              {
+                "id": "10957-9801-2510211825-2510212010--32672",
+                "origin": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T18:25:00",
+                "arrival": "2025-10-21T20:10:00",
+                "durationInMinutes": 105,
+                "flightNumber": "2681",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.168581
+      },
+      {
+        "id": "10075-2510212250--32672-1-9801-2510220640",
+        "price": {
+          "raw": 10019.5,
+          "formatted": "₹10,020",
+          "pricingOptionId": "3pBAJX582CSb"
+        },
+        "legs": [
+          {
+            "id": "10075-2510212250--32672-1-9801-2510220640",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 470,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T22:50:00",
+            "arrival": "2025-10-22T06:40:00",
+            "timeDeltaInDays": 1,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32672,
+                  "alternateId": "AI",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+                  "name": "Air India",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-10957-2510212250-2510220100--32672",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T22:50:00",
+                "arrival": "2025-10-22T01:00:00",
+                "durationInMinutes": 130,
+                "flightNumber": "2986",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              },
+              {
+                "id": "10957-9801-2510220455-2510220640--32672",
+                "origin": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-22T04:55:00",
+                "arrival": "2025-10-22T06:40:00",
+                "durationInMinutes": 105,
+                "flightNumber": "823",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.166685
+      },
+      {
+        "id": "10075-2510210130--32672-1-9801-2510210640",
+        "price": {
+          "raw": 10019.5,
+          "formatted": "₹10,020",
+          "pricingOptionId": "E74b7zamK6XH"
+        },
+        "legs": [
+          {
+            "id": "10075-2510210130--32672-1-9801-2510210640",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 310,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T01:30:00",
+            "arrival": "2025-10-21T06:40:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32672,
+                  "alternateId": "AI",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+                  "name": "Air India",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-10957-2510210130-2510210345--32672",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T01:30:00",
+                "arrival": "2025-10-21T03:45:00",
+                "durationInMinutes": 135,
+                "flightNumber": "2422",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              },
+              {
+                "id": "10957-9801-2510210455-2510210640--32672",
+                "origin": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T04:55:00",
+                "arrival": "2025-10-21T06:40:00",
+                "durationInMinutes": 105,
+                "flightNumber": "823",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.150557
+      },
+      {
+        "id": "10075-2510212155--32672-1-9801-2510220640",
+        "price": {
+          "raw": 9914.0,
+          "formatted": "₹9,914",
+          "pricingOptionId": "tSe4haLfFPTs"
+        },
+        "legs": [
+          {
+            "id": "10075-2510212155--32672-1-9801-2510220640",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 525,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T21:55:00",
+            "arrival": "2025-10-22T06:40:00",
+            "timeDeltaInDays": 1,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32672,
+                  "alternateId": "AI",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+                  "name": "Air India",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "fully_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-10957-2510212155-2510220015--32672",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T21:55:00",
+                "arrival": "2025-10-22T00:15:00",
+                "durationInMinutes": 140,
+                "flightNumber": "2950",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              },
+              {
+                "id": "10957-9801-2510220455-2510220640--32672",
+                "origin": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-22T04:55:00",
+                "arrival": "2025-10-22T06:40:00",
+                "durationInMinutes": 105,
+                "flightNumber": "823",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.147822
+      },
+      {
+        "id": "10075-2510210035--32672-1-9801-2510210640",
+        "price": {
+          "raw": 10618.0,
+          "formatted": "₹10,618",
+          "pricingOptionId": "xzip1dkoqAHV"
+        },
+        "legs": [
+          {
+            "id": "10075-2510210035--32672-1-9801-2510210640",
+            "origin": {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai",
+              "displayCode": "BOM",
+              "city": "Mumbai",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "destination": {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara",
+              "displayCode": "BDQ",
+              "city": "Vadodara",
+              "country": "India",
+              "isHighlighted": false
+            },
+            "durationInMinutes": 365,
+            "stopCount": 1,
+            "isSmallestStops": false,
+            "departure": "2025-10-21T00:35:00",
+            "arrival": "2025-10-21T06:40:00",
+            "timeDeltaInDays": 0,
+            "carriers": {
+              "marketing": [
+                {
+                  "id": -32672,
+                  "alternateId": "AI",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+                  "name": "Air India",
+                  "allianceId": 0
+                }
+              ],
+              "operating": [
+                {
+                  "id": -32671,
+                  "alternateId": "IX",
+                  "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/IX.png",
+                  "name": "Air India Express",
+                  "allianceId": 0
+                }
+              ],
+              "operationType": "partially_operated"
+            },
+            "segments": [
+              {
+                "id": "10075-10957-2510210035-2510210255--32672",
+                "origin": {
+                  "flightPlaceId": "BOM",
+                  "displayCode": "BOM",
+                  "parent": {
+                    "flightPlaceId": "IBOM",
+                    "displayCode": "BOM",
+                    "name": "Mumbai",
+                    "type": "City"
+                  },
+                  "name": "Mumbai",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T00:35:00",
+                "arrival": "2025-10-21T02:55:00",
+                "durationInMinutes": 140,
+                "flightNumber": "9485",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32671,
+                  "name": "Air India Express",
+                  "alternateId": "IX",
+                  "allianceId": 0,
+                  "displayCode": "IX"
+                }
+              },
+              {
+                "id": "10957-9801-2510210455-2510210640--32672",
+                "origin": {
+                  "flightPlaceId": "DEL",
+                  "displayCode": "DEL",
+                  "parent": {
+                    "flightPlaceId": "IDEL",
+                    "displayCode": "DEL",
+                    "name": "New Delhi",
+                    "type": "City"
+                  },
+                  "name": "Indira Gandhi International ",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "destination": {
+                  "flightPlaceId": "BDQ",
+                  "displayCode": "BDQ",
+                  "parent": {
+                    "flightPlaceId": "IBDQ",
+                    "displayCode": "BDQ",
+                    "name": "Vadodara",
+                    "type": "City"
+                  },
+                  "name": "Vadodara",
+                  "type": "Airport",
+                  "country": "India"
+                },
+                "departure": "2025-10-21T04:55:00",
+                "arrival": "2025-10-21T06:40:00",
+                "durationInMinutes": 105,
+                "flightNumber": "823",
+                "marketingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                },
+                "operatingCarrier": {
+                  "id": -32672,
+                  "name": "Air India",
+                  "alternateId": "AI",
+                  "allianceId": -31999,
+                  "displayCode": "AI"
+                }
+              }
+            ]
+          }
+        ],
+        "isSelfTransfer": false,
+        "isProtectedSelfTransfer": false,
+        "farePolicy": {
+          "isChangeAllowed": false,
+          "isPartiallyChangeable": false,
+          "isCancellationAllowed": false,
+          "isPartiallyRefundable": false
+        },
+        "fareAttributes": {},
+        "isMashUp": false,
+        "hasFlexibleOptions": false,
+        "score": 0.146196
+      }
+    ],
+    "messages": [],
+    "filterStats": {
+      "duration": {
+        "min": 65,
+        "max": 525,
+        "multiCityMin": 65,
+        "multiCityMax": 525
+      },
+      "airports": [
+        {
+          "city": "Mumbai",
+          "airports": [
+            {
+              "id": "BOM",
+              "entityId": "95673320",
+              "name": "Mumbai"
+            }
+          ]
+        },
+        {
+          "city": "Vadodara",
+          "airports": [
+            {
+              "id": "BDQ",
+              "entityId": "95673367",
+              "name": "Vadodara"
+            }
+          ]
+        }
+      ],
+      "carriers": [
+        {
+          "id": -32672,
+          "alternateId": "AI",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/AI.png",
+          "name": "Air India",
+          "allianceId": -31999
+        },
+        {
+          "id": -32213,
+          "alternateId": "49",
+          "logoUrl": "https://logos.skyscnr.com/images/airlines/favicon/49.png",
+          "name": "IndiGo",
+          "allianceId": 0
+        }
+      ],
+      "stopPrices": {
+        "direct": {
+          "isPresent": true,
+          "formattedPrice": "₹3,160",
+          "rawPrice": 3160.0
+        },
+        "one": {
+          "isPresent": true,
+          "formattedPrice": "₹9,914",
+          "rawPrice": 9914.0
+        },
+        "twoOrMore": {
+          "isPresent": false
+        }
+      },
+      "alliances": [
+        {
+          "id": -31999,
+          "name": "Star Alliance"
+        }
+      ]
+    },
+    "flightsSessionId": "88e5f6de-bc49-4c93-be3f-f62c529c2831",
+    "destinationImageUrl": "https://content.skyscnr.com/m/3719e8f4a5daf43d/original/Flights-Placeholder.jpg",
+    "token": "eyJhIjoxLCJjIjowLCJpIjowLCJjYyI6ImVjb25vbXkiLCJvIjoiQk9NIiwiZCI6IkJEUSIsImQxIjoiMjAyNS0xMC0yMSJ9"
+  },
+  "status": true,
+  "message": "Successful"
+}

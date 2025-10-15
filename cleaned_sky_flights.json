@@ -1,0 +1,1244 @@
+{
+  "success": true,
+  "search_info": {
+    "session_id": "KLUv_SCN3QMA0sgdHrC5AQzDpFvymszasnuX0agAPWK7u_voSMocUwEgIQ0TIO92XtZV2tkMvSXHOR_X2c7xqfV2HYoiSSkAw1GTdVWEe5WxH_a_Zjn_uTX2WNZ72fYvjNGXHAHBnGzUG6QtXr7OPjunj_3RZ1vjhVbKZGgGpwCEZwgA",
+    "total_results": 10,
+    "status": "incomplete"
+  },
+  "summary": {
+    "total_flights": 10,
+    "cheapest_price": "₹3,160",
+    "direct_flight_available": true,
+    "direct_flight_price": "₹3,160",
+    "airlines": [
+      {
+        "name": "Air India",
+        "code": "AI",
+        "logo": "https://logos.skyscnr.com/images/airlines/favicon/AI.png"
+      },
+      {
+        "name": "IndiGo",
+        "code": "49",
+        "logo": "https://logos.skyscnr.com/images/airlines/favicon/49.png"
+      }
+    ]
+  },
+  "flights": [
+    {
+      "id": "10075-2510210555--32672-0-9801-2510210715",
+      "price": {
+        "amount": 3159.5,
+        "formatted": "₹3,160",
+        "pricing_option_id": "kJJEsa2POSnK"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "05:55",
+            "datetime": "21 Oct 2025, 05:55 AM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "07:15",
+            "datetime": "21 Oct 2025, 07:15 AM"
+          },
+          "duration": "1h 20m",
+          "stops": 0,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI2673",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "05:55",
+                "datetime": "21 Oct 2025, 05:55 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "07:15",
+                "datetime": "21 Oct 2025, 07:15 AM"
+              },
+              "duration": "1h 20m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "1h 20m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": true,
+        "is_shortest": false,
+        "is_best": false,
+        "other": [
+          "cheapest",
+          "third_shortest"
+        ]
+      },
+      "score": 0.47354
+    },
+    {
+      "id": "10075-2510210525--32213-0-9801-2510210635",
+      "price": {
+        "amount": 3176.0,
+        "formatted": "₹3,176",
+        "pricing_option_id": "gG-sxpDJH0rK"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "05:25",
+            "datetime": "21 Oct 2025, 05:25 AM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "06:35",
+            "datetime": "21 Oct 2025, 06:35 AM"
+          },
+          "duration": "1h 10m",
+          "stops": 0,
+          "airlines": [
+            "IndiGo"
+          ],
+          "segments": [
+            {
+              "flight_number": "6E6187",
+              "airline": "IndiGo",
+              "airline_code": "6E",
+              "operating_airline": "IndiGo",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "05:25",
+                "datetime": "21 Oct 2025, 05:25 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "06:35",
+                "datetime": "21 Oct 2025, 06:35 AM"
+              },
+              "duration": "1h 10m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "1h 10m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": true,
+        "other": [
+          "second_cheapest",
+          "second_shortest"
+        ]
+      },
+      "score": 0.999
+    },
+    {
+      "id": "10075-2510211920--32213-0-9801-2510212025",
+      "price": {
+        "amount": 4468.0,
+        "formatted": "₹4,468",
+        "pricing_option_id": "1q87jDUt9JLp"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "19:20",
+            "datetime": "21 Oct 2025, 07:20 PM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "20:25",
+            "datetime": "21 Oct 2025, 08:25 PM"
+          },
+          "duration": "1h 5m",
+          "stops": 0,
+          "airlines": [
+            "IndiGo"
+          ],
+          "segments": [
+            {
+              "flight_number": "6E618",
+              "airline": "IndiGo",
+              "airline_code": "6E",
+              "operating_airline": "IndiGo",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "19:20",
+                "datetime": "21 Oct 2025, 07:20 PM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "20:25",
+                "datetime": "21 Oct 2025, 08:25 PM"
+              },
+              "duration": "1h 5m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "1h 5m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": true,
+        "is_best": false,
+        "other": [
+          "third_cheapest",
+          "shortest"
+        ]
+      },
+      "score": 0.61932
+    },
+    {
+      "id": "10075-2510212155--32672-1-9801-2510220640",
+      "price": {
+        "amount": 9914.0,
+        "formatted": "₹9,914",
+        "pricing_option_id": "tSe4haLfFPTs"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "21:55",
+            "datetime": "21 Oct 2025, 09:55 PM"
+          },
+          "arrival": {
+            "date": "2025-10-22",
+            "time": "06:40",
+            "datetime": "22 Oct 2025, 06:40 AM"
+          },
+          "duration": "8h 45m",
+          "stops": 1,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI2950",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "21:55",
+                "datetime": "21 Oct 2025, 09:55 PM"
+              },
+              "arrival": {
+                "date": "2025-10-22",
+                "time": "00:15",
+                "datetime": "22 Oct 2025, 12:15 AM"
+              },
+              "duration": "2h 20m"
+            },
+            {
+              "flight_number": "AI823",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-22",
+                "time": "04:55",
+                "datetime": "22 Oct 2025, 04:55 AM"
+              },
+              "arrival": {
+                "date": "2025-10-22",
+                "time": "06:40",
+                "datetime": "22 Oct 2025, 06:40 AM"
+              },
+              "duration": "1h 45m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "8h 45m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": false,
+        "other": []
+      },
+      "score": 0.147822
+    },
+    {
+      "id": "10075-2510212250--32672-1-9801-2510220640",
+      "price": {
+        "amount": 10019.5,
+        "formatted": "₹10,020",
+        "pricing_option_id": "3pBAJX582CSb"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "22:50",
+            "datetime": "21 Oct 2025, 10:50 PM"
+          },
+          "arrival": {
+            "date": "2025-10-22",
+            "time": "06:40",
+            "datetime": "22 Oct 2025, 06:40 AM"
+          },
+          "duration": "7h 50m",
+          "stops": 1,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI2986",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "22:50",
+                "datetime": "21 Oct 2025, 10:50 PM"
+              },
+              "arrival": {
+                "date": "2025-10-22",
+                "time": "01:00",
+                "datetime": "22 Oct 2025, 01:00 AM"
+              },
+              "duration": "2h 10m"
+            },
+            {
+              "flight_number": "AI823",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-22",
+                "time": "04:55",
+                "datetime": "22 Oct 2025, 04:55 AM"
+              },
+              "arrival": {
+                "date": "2025-10-22",
+                "time": "06:40",
+                "datetime": "22 Oct 2025, 06:40 AM"
+              },
+              "duration": "1h 45m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "7h 50m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": false,
+        "other": []
+      },
+      "score": 0.166685
+    },
+    {
+      "id": "10075-2510210130--32672-1-9801-2510210640",
+      "price": {
+        "amount": 10019.5,
+        "formatted": "₹10,020",
+        "pricing_option_id": "E74b7zamK6XH"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "01:30",
+            "datetime": "21 Oct 2025, 01:30 AM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "06:40",
+            "datetime": "21 Oct 2025, 06:40 AM"
+          },
+          "duration": "5h 10m",
+          "stops": 1,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI2422",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "01:30",
+                "datetime": "21 Oct 2025, 01:30 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "03:45",
+                "datetime": "21 Oct 2025, 03:45 AM"
+              },
+              "duration": "2h 15m"
+            },
+            {
+              "flight_number": "AI823",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "04:55",
+                "datetime": "21 Oct 2025, 04:55 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "06:40",
+                "datetime": "21 Oct 2025, 06:40 AM"
+              },
+              "duration": "1h 45m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "5h 10m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": false,
+        "other": []
+      },
+      "score": 0.150557
+    },
+    {
+      "id": "10075-2510211510--32672-1-9801-2510212010",
+      "price": {
+        "amount": 10221.0,
+        "formatted": "₹10,221",
+        "pricing_option_id": "ohJlfNupgBEk"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "15:10",
+            "datetime": "21 Oct 2025, 03:10 PM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "20:10",
+            "datetime": "21 Oct 2025, 08:10 PM"
+          },
+          "duration": "5h 0m",
+          "stops": 1,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI2442",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "15:10",
+                "datetime": "21 Oct 2025, 03:10 PM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "17:25",
+                "datetime": "21 Oct 2025, 05:25 PM"
+              },
+              "duration": "2h 15m"
+            },
+            {
+              "flight_number": "AI2681",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "18:25",
+                "datetime": "21 Oct 2025, 06:25 PM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "20:10",
+                "datetime": "21 Oct 2025, 08:10 PM"
+              },
+              "duration": "1h 45m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "5h 0m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": false,
+        "other": []
+      },
+      "score": 0.179446
+    },
+    {
+      "id": "10075-2510211150--32672-1-9801-2510211700",
+      "price": {
+        "amount": 10221.0,
+        "formatted": "₹10,221",
+        "pricing_option_id": "0PuUv7s8nAoK"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "11:50",
+            "datetime": "21 Oct 2025, 11:50 AM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "17:00",
+            "datetime": "21 Oct 2025, 05:00 PM"
+          },
+          "duration": "5h 10m",
+          "stops": 1,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI2419",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "11:50",
+                "datetime": "21 Oct 2025, 11:50 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "14:05",
+                "datetime": "21 Oct 2025, 02:05 PM"
+              },
+              "duration": "2h 15m"
+            },
+            {
+              "flight_number": "AI2866",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "15:00",
+                "datetime": "21 Oct 2025, 03:00 PM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "17:00",
+                "datetime": "21 Oct 2025, 05:00 PM"
+              },
+              "duration": "2h 0m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "5h 10m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": false,
+        "other": []
+      },
+      "score": 0.1712
+    },
+    {
+      "id": "10075-2510211440--32672-1-9801-2510212010",
+      "price": {
+        "amount": 10449.0,
+        "formatted": "₹10,449",
+        "pricing_option_id": "an3vR6aAWS57"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "14:40",
+            "datetime": "21 Oct 2025, 02:40 PM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "20:10",
+            "datetime": "21 Oct 2025, 08:10 PM"
+          },
+          "duration": "5h 30m",
+          "stops": 1,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI2944",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "14:40",
+                "datetime": "21 Oct 2025, 02:40 PM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "16:55",
+                "datetime": "21 Oct 2025, 04:55 PM"
+              },
+              "duration": "2h 15m"
+            },
+            {
+              "flight_number": "AI2681",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "18:25",
+                "datetime": "21 Oct 2025, 06:25 PM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "20:10",
+                "datetime": "21 Oct 2025, 08:10 PM"
+              },
+              "duration": "1h 45m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "5h 30m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": false,
+        "other": []
+      },
+      "score": 0.168581
+    },
+    {
+      "id": "10075-2510210035--32672-1-9801-2510210640",
+      "price": {
+        "amount": 10618.0,
+        "formatted": "₹10,618",
+        "pricing_option_id": "xzip1dkoqAHV"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "00:35",
+            "datetime": "21 Oct 2025, 12:35 AM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "06:40",
+            "datetime": "21 Oct 2025, 06:40 AM"
+          },
+          "duration": "6h 5m",
+          "stops": 1,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI9485",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India Express",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "00:35",
+                "datetime": "21 Oct 2025, 12:35 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "02:55",
+                "datetime": "21 Oct 2025, 02:55 AM"
+              },
+              "duration": "2h 20m"
+            },
+            {
+              "flight_number": "AI823",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "DEL",
+                "airport_name": "Indira Gandhi International ",
+                "city": "New Delhi",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "04:55",
+                "datetime": "21 Oct 2025, 04:55 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "06:40",
+                "datetime": "21 Oct 2025, 06:40 AM"
+              },
+              "duration": "1h 45m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "6h 5m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": false,
+        "other": []
+      },
+      "score": 0.146196
+    }
+  ],
+  "quick_picks": {
+    "cheapest": {
+      "id": "10075-2510210555--32672-0-9801-2510210715",
+      "price": {
+        "amount": 3159.5,
+        "formatted": "₹3,160",
+        "pricing_option_id": "kJJEsa2POSnK"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "05:55",
+            "datetime": "21 Oct 2025, 05:55 AM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "07:15",
+            "datetime": "21 Oct 2025, 07:15 AM"
+          },
+          "duration": "1h 20m",
+          "stops": 0,
+          "airlines": [
+            "Air India"
+          ],
+          "segments": [
+            {
+              "flight_number": "AI2673",
+              "airline": "Air India",
+              "airline_code": "AI",
+              "operating_airline": "Air India",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "05:55",
+                "datetime": "21 Oct 2025, 05:55 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "07:15",
+                "datetime": "21 Oct 2025, 07:15 AM"
+              },
+              "duration": "1h 20m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "1h 20m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": true,
+        "is_shortest": false,
+        "is_best": false,
+        "other": [
+          "cheapest",
+          "third_shortest"
+        ]
+      },
+      "score": 0.47354
+    },
+    "shortest": {
+      "id": "10075-2510210525--32213-0-9801-2510210635",
+      "price": {
+        "amount": 3176.0,
+        "formatted": "₹3,176",
+        "pricing_option_id": "gG-sxpDJH0rK"
+      },
+      "legs": [
+        {
+          "from": {
+            "airport_code": "BOM",
+            "airport_name": "Mumbai",
+            "city": "Mumbai",
+            "country": "India"
+          },
+          "to": {
+            "airport_code": "BDQ",
+            "airport_name": "Vadodara",
+            "city": "Vadodara",
+            "country": "India"
+          },
+          "departure": {
+            "date": "2025-10-21",
+            "time": "05:25",
+            "datetime": "21 Oct 2025, 05:25 AM"
+          },
+          "arrival": {
+            "date": "2025-10-21",
+            "time": "06:35",
+            "datetime": "21 Oct 2025, 06:35 AM"
+          },
+          "duration": "1h 10m",
+          "stops": 0,
+          "airlines": [
+            "IndiGo"
+          ],
+          "segments": [
+            {
+              "flight_number": "6E6187",
+              "airline": "IndiGo",
+              "airline_code": "6E",
+              "operating_airline": "IndiGo",
+              "from": {
+                "airport_code": "BOM",
+                "airport_name": "Mumbai",
+                "city": "Mumbai",
+                "country": "India"
+              },
+              "to": {
+                "airport_code": "BDQ",
+                "airport_name": "Vadodara",
+                "city": "Vadodara",
+                "country": "India"
+              },
+              "departure": {
+                "date": "2025-10-21",
+                "time": "05:25",
+                "datetime": "21 Oct 2025, 05:25 AM"
+              },
+              "arrival": {
+                "date": "2025-10-21",
+                "time": "06:35",
+                "datetime": "21 Oct 2025, 06:35 AM"
+              },
+              "duration": "1h 10m"
+            }
+          ]
+        }
+      ],
+      "total_duration": "1h 10m",
+      "fare_policy": {
+        "change_allowed": false,
+        "cancellation_allowed": false,
+        "partially_refundable": false
+      },
+      "tags": {
+        "is_cheapest": false,
+        "is_shortest": false,
+        "is_best": true,
+        "other": [
+          "second_cheapest",
+          "second_shortest"
+        ]
+      },
+      "score": 0.999
+    }
+  }
+}
